@@ -10,3 +10,4 @@ Optimized the system for scalability and integrated it with Python scripts for u
 Tools & Technologies: Python, Pandas, Scikit-learn, Kaggle Dataset, Machine Learning, Data Preprocessing.
 
 Outcome: Successfully recommended highly relevant anime to users based on their preferences, with high accuracy and scalability.
+ 
